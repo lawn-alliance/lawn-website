@@ -1,0 +1,9 @@
+<!-- home.html -->
+{% extends "lawn_website/public/base.html" %}
+
+{% block content %}
+    <h1>LAWN Alliance</h1>
+    <p>Welcome. Looking for a home, or bringing your corp with you?</p>
+    <a href="{% url 'find_corp' %}">Find a corp</a>
+    <a href="{% url 'bring_corp' %}">Bring a corp in</a>
+{% endblock %}

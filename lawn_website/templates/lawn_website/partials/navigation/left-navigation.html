@@ -1,0 +1,7 @@
+{% load i18n %}
+{% load navactive %}
+
+{% url 'lawn_website:index' as url_index %}
+{% navactive request 'lawn_website:index' as navactive_index %}
+{% translate "Home" as l10n_index %}
+{% include "lawn_website/partials/navigation/navigation-item.html" with url=url_index navactive=navactive_index title=l10n_index %}
